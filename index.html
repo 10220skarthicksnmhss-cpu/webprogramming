@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin | Add Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>Admin Panel</h2>
+    <ul>
+        <li>Dashboard</li>
+        <li class="active">Add Student</li>
+        <li>View Students</li>
+        <li>Faculty</li>
+        <li>Logout</li>
+    </ul>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+    <h1>Add New Student</h1>
+
+    <form id="studentForm">
+
+        <div class="grid">
+
+            <div>
+                <label>Full Name</label>
+                <input type="text" id="name">
+            </div>
+
+            <div>
+                <label>Register Number</label>
+                <input type="text" id="regno">
+            </div>
+
+            <div>
+                <label>Date of Birth</label>
+                <input type="date" id="dob">
+            </div>
+
+            <div>
+                <label>Gender</label>
+                <select id="gender">
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Department</label>
+                <select id="dept">
+                    <option value="">Select</option>
+                    <option>CSE</option>
+                    <option>ECE</option>
+                    <option>EEE</option>
+                    <option>MECH</option>
+                    <option>CIVIL</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Year</label>
+                <select id="year">
+                    <option value="">Select</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Email</label>
+                <input type="email" id="email">
+            </div>
+
+            <div>
+                <label>Mobile</label>
+                <input type="text" id="mobile">
+            </div>
+
+        </div>
+
+        <label>Address</label>
+        <textarea id="address"></textarea>
+
+        <button type="submit">Save Student</button>
+
+        <p id="error"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

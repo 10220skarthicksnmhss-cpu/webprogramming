@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.view-toggle button {
+    margin-left: 8px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.view-toggle .active {
+    background: #2563eb;
+    color: white;
+}
+
+/* Container */
+.container {
+    padding: 30px;
+}
+
+/* Student Card */
+.student-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+}
+
+.avatar {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg,#6366f1,#a855f7);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.meta {
+    display: flex;
+    gap: 30px;
+}
+
+.meta span {
+    font-size: 12px;
+    color: gray;
+}
+
+.cgpa {
+    color: green;
+}
+
+/* Tabs */
+.tabs {
+    margin: 20px 0;
+}
+
+.tab {
+    background: none;
+    border: none;
+    margin-right: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.tab.active {
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+/* Progress bar */
+.progress {
+    background: #e5e7eb;
+    height: 8px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.progress div {
+    height: 100%;
+    background: #22c55e;
+    border-radius: 10px;
+}
+
+.progress.warning div {
+    background: #facc15;
+}
+
+/* Status */
+.status {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.status.good {
+    background: #dcfce7;
+    color: #166534;
+}

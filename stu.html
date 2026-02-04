@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Management System</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<!-- Top Navbar -->
+<header class="navbar">
+    <div class="logo">
+        🎓 College Management System
+    </div>
+    <div class="view-toggle">
+        <span>View as:</span>
+        <button class="active">Student</button>
+        <button>Staff</button>
+    </div>
+</header>
+
+<!-- Main Container -->
+<div class="container">
+
+    <!-- Student Card -->
+    <div class="student-card">
+        <div class="profile">
+            <div class="avatar">EJ</div>
+            <div class="info">
+                <h2>Emma Johnson</h2>
+                <p>CS2022001 | Computer Science</p>
+            </div>
+        </div>
+
+        <div class="meta">
+            <div>
+                <span>Batch</span>
+                <strong>2022 - 2026</strong>
+            </div>
+            <div>
+                <span>Current Semester</span>
+                <strong>Semester 6</strong>
+            </div>
+            <div>
+                <span>Email</span>
+                <strong>emma.j@college.edu</strong>
+            </div>
+            <div>
+                <span>CGPA</span>
+                <strong class="cgpa">9.02</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button class="tab active">Attendance</button>
+        <button class="tab">Timetable</button>
+        <button class="tab">Marks</button>
+    </div>
+
+    <!-- Attendance Section -->
+    <div class="card">
+        <div class="card-header">
+            <h3>Current Semester Attendance</h3>
+            <span class="overall">Overall: <strong>92%</strong></span>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Classes Attended</th>
+                    <th>Total Classes</th>
+                    <th>Percentage</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Data Structures</td>
+                    <td>42</td>
+                    <td>45</td>
+                    <td>
+                        <div class="progress">
+                            <div style="width:93%"></div>
+                        </div>
+                        93%
+                    </td>
+                    <td><span class="status good">Good</span></td>
+                </tr>
+
+                <tr>
+                    <td>Database Management</td>
+                    <td>38</td>
+                    <td>42</td>
+                    <td>
+                        <div class="progress">
+                            <div style="width:90%"></div>
+                        </div>
+                        90%
+                    </td>
+                    <td><span class="status good">Good</span></td>
+                </tr>
+
+                <tr>
+                    <td>Operating Systems</td>
+                    <td>40</td>
+                    <td>45</td>
+                    <td>
+                        <div class="progress warning">
+                            <div style="width:89%"></div>
+                        </div>
+                        89%
+                    </td>
+                    <td><span class="status good">Good</span></td>
+                </tr>
+
+                <tr>
+                    <td>Computer Networks</td>
+                    <td>35</td>
+                    <td>38</td>
+                    <td>
+                        <div class="progress">
+                            <div style="width:92%"></div>
+                        </div>
+                        92%
+                    </td>
+                    <td><span class="status good">Good</span></td>
+                </tr>
+
+                <tr>
+                    <td>Web Technologies</td>
+                    <td>44</td>
+                    <td>45</td>
+                    <td>
+                        <div class="progress">
+                            <div style="width:98%"></div>
+                        </div>
+                        98%
+                    </td>
+                    <td><span class="status good">Good</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script1.js"></script>
+</body>
+</html>
